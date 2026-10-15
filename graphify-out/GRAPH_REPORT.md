@@ -1,17 +1,17 @@
-# Graph Report - cave-server  (2026-09-30)
+# Graph Report - cave-server  (2026-10-14)
 
 ## Corpus Check
-- 31 files · ~12,854 words
+- 31 files · ~13,159 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 8 file(s) not represented in the graph (top: (none) 7, .conf 1)
+- Unclassified: 9 file(s) not represented in the graph (top: (none) 7, .example 1, .conf 1)
 
 ## Summary
-- 146 nodes · 146 edges · 29 communities (15 shown, 14 thin omitted)
+- 147 nodes · 147 edges · 30 communities (16 shown, 14 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 3 edges (avg confidence: 0.88)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `919087ac`
+- Built from commit: `986e09ab`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -45,6 +45,7 @@
 - AGENTS.md
 - backup-critical-data.sh
 - LXC 102 — Arr stack
+- LXC 103 — Jellystat and Jellyseerr
 
 ## God Nodes (most connected - your core abstractions)
 1. `Repository operational architecture` - 13 edges
@@ -73,7 +74,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (29 total, 14 thin omitted)
+## Communities (30 total, 14 thin omitted)
 
 ### Community 0 - "Cave server architecture"
 Cohesion: 0.25
@@ -84,8 +85,8 @@ Cohesion: 0.36
 Nodes (7): check_id(), contains_id(), LOCK_FILE, REPO_ROOT, update-images.sh script, usage(), VALID_IDS
 
 ### Community 2 - "Repository operational architecture"
-Cohesion: 0.09
-Nodes (19): Compose services, LXC 103 — Jellystat and Jellyseerr, LXC definition, Operations, Active Compose services, LXC 104 — Monitoring and service portal, LXC definition, Operations (+11 more)
+Cohesion: 0.12
+Nodes (15): Active Compose services, LXC 104 — Monitoring and service portal, LXC definition, Operations, Home Assistant server panel, Restore or update the dashboard, Maintenance, Private network share (+7 more)
 
 ### Community 3 - "radarr"
 Cohesion: 0.52
@@ -132,8 +133,12 @@ Cohesion: 0.40
 Nodes (4): Compose project, LXC 101 — qBittorrent, LXC definition, Operations
 
 ### Community 28 - "LXC 102 — Arr stack"
+Cohesion: 0.33
+Nodes (5): Active Compose services, LXC 102 — Arr stack, LXC definition, Operations, RomM first-time setup
+
+### Community 29 - "LXC 103 — Jellystat and Jellyseerr"
 Cohesion: 0.40
-Nodes (4): Active Compose services, LXC 102 — Arr stack, LXC definition, Operations
+Nodes (4): Compose services, LXC 103 — Jellystat and Jellyseerr, LXC definition, Operations
 
 ## Knowledge Gaps
 - **67 isolated node(s):** `var.pm_api_token_id`, `var.pm_api_token_secret`, `backup-critical-data.sh script`, `fix-perms.sh script`, `season_rules` (+62 more)
@@ -143,13 +148,13 @@ Nodes (4): Active Compose services, LXC 102 — Arr stack, LXC definition, Opera
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Repository operational architecture` connect `Repository operational architecture` to `LXC 105 — Immich`, `LXC 100 — Jellyfin`, `Migration plan VM 200 to multi-LXC architecture`, `LXC 101 — qBittorrent`, `LXC 102 — Arr stack`?**
-  _High betweenness centrality (0.139) - this node is a cross-community bridge._
+- **Why does `Repository operational architecture` connect `Repository operational architecture` to `LXC 105 — Immich`, `LXC 100 — Jellyfin`, `Migration plan VM 200 to multi-LXC architecture`, `LXC 101 — qBittorrent`, `LXC 102 — Arr stack`, `LXC 103 — Jellystat and Jellyseerr`?**
+  _High betweenness centrality (0.142) - this node is a cross-community bridge._
 - **Why does `Migration plan VM 200 to multi-LXC architecture` connect `Migration plan VM 200 to multi-LXC architecture` to `Repository operational architecture`?**
   _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **What connects `var.pm_api_token_id`, `var.pm_api_token_secret`, `backup-critical-data.sh script` to the rest of the system?**
   _67 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Repository operational architecture` be split into smaller, more focused modules?**
-  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
 - **Should `Terraform module: iac` be split into smaller, more focused modules?**
   _Cohesion score 0.12554112554112554 - nodes in this community are weakly interconnected._

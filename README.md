@@ -21,7 +21,7 @@ The host is a Proxmox node named `cave`.
 | --- | --- | --- | --- | --- |
 | 100 | `jellyfin` | [`docker/100`](docker/100/README.md) | Jellyfin | `/mnt/lake1t`, `/mnt/seagate4t` |
 | 101 | `qbittorrent` | [`docker/101`](docker/101/README.md) | qBittorrent + Gluetun/ProtonVPN | `/mnt/lake1t` |
-| 102 | `arr-stack` | [`docker/102`](docker/102/README.md) | Prowlarr, Radarr, Sonarr, Bazarr, FlareSolverr, AudioBookShelf, Shelfarr | both data mounts |
+| 102 | `arr-stack` | [`docker/102`](docker/102/README.md) | Prowlarr, Radarr, Sonarr, Bazarr, FlareSolverr, AudioBookShelf, Shelfarr, RomM + MariaDB | both data mounts |
 | 103 | `jellystats` | [`docker/103`](docker/103/README.md) | Jellystat + PostgreSQL, Jellyseerr | both data mounts |
 | 104 | `monitoring` | [`docker/104`](docker/104/README.md) | Homarr, File Browser, Watchtower | both data mounts |
 | 105* | `immich` | [`docker/105`](docker/105/README.md) | Immich + PostgreSQL + Valkey | both data mounts |

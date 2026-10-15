@@ -40,9 +40,35 @@ The entry point includes the following files:
 | Shelfarr | `5056` | Audiobook/ebook automation |
 | Grimmory | `6060` | Ebook and audiobook management |
 | MariaDB | internal | Grimmory database |
+| RomM | `8080` | ROM library and game management |
+| `romm-db` | internal | Dedicated RomM MariaDB database |
 
 The Compose entry point is `docker-compose.yml`. `bookshelf` and
 `lazylibrarian` have Compose files but are commented out and are not active.
+
+### RomM first-time setup
+
+1. Copy [`romm/env.example`](romm/env.example) to the untracked
+   `docker/102/romm/.env` and fill its values. Generate three separate secrets
+   with `openssl rand -hex 32`.
+   `ROMM_DB_PASSWORD` must be the same for RomM and `romm-db`; Compose passes it
+   to both. Set at least one metadata provider before scanning.
+2. Set `ROMM_LIBRARY_PATH` to an absolute path inside LXC 102. It must be the
+   parent of `roms/`, for example `/mnt/lake1t/romm/library` containing
+   `roms/snes/game.sfc`. Create the path and its `roms/` directory on the
+   underlying storage before starting Compose. Use the existing `/mnt/lake1t`
+   or `/mnt/seagate4t` mounts for persistent ROM storage.
+3. Create `/var/lib/cave-appdata/romm/{resources,redis-data,assets,config,mariadb}`
+   on LXC 102's SSD-backed root disk. These hold cover art, cache, uploads,
+   configuration, and the database. Ensure Docker can write to them.
+4. Run `docker compose config` and `docker compose up -d romm romm-db` from
+   `docker/102`, then open `http://<LXC-102-IP>:8080` to create the first admin
+   account. Back up the RomM app data and ROM library together.
+
+RomM uses its embedded Valkey service; the `/redis-data` mount persists its
+background-task cache. The [RomM quick start](https://docs.romm.app/latest/getting-started/quick-start/)
+and [library layout guide](https://docs.romm.app/latest/getting-started/folder-structure/)
+describe scanning and supported platform folder names.
 
 Active service configuration and databases are stored under
 `/var/lib/cave-appdata` on the LXC's SSD-backed root disk. The old service

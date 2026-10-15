@@ -511,66 +511,6 @@
       "source_location": "L1"
     },
     {
-      "id": "docker_103_readme",
-      "label": "103/README.md",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Repository operational architecture",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "103/readme.md",
-      "source_file": "docker/103/README.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "docker_103_readme_compose_services",
-      "label": "Compose services",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Repository operational architecture",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "compose services",
-      "source_file": "docker/103/README.md",
-      "source_location": "L26"
-    },
-    {
-      "id": "docker_103_readme_lxc_103_jellystat_and_jellyseerr",
-      "label": "LXC 103 \u2014 Jellystat and Jellyseerr",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Repository operational architecture",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "lxc 103 \u2014 jellystat and jellyseerr",
-      "source_file": "docker/103/README.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "docker_103_readme_lxc_definition",
-      "label": "LXC definition",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Repository operational architecture",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "lxc definition",
-      "source_file": "docker/103/README.md",
-      "source_location": "L6"
-    },
-    {
-      "id": "docker_103_readme_operations",
-      "label": "Operations",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Repository operational architecture",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "operations",
-      "source_file": "docker/103/README.md",
-      "source_location": "L38"
-    },
-    {
       "id": "docker_104_readme",
       "label": "104/README.md",
       "_origin": "ast",
@@ -1093,7 +1033,79 @@
       "node_kind": "heading",
       "norm_label": "operations",
       "source_file": "docker/102/README.md",
-      "source_location": "L56"
+      "source_location": "L82"
+    },
+    {
+      "id": "docker_102_readme_romm_first_time_setup",
+      "label": "RomM first-time setup",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "LXC 102 \u2014 Arr stack",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "romm first-time setup",
+      "source_file": "docker/102/README.md",
+      "source_location": "L49"
+    },
+    {
+      "id": "docker_103_readme",
+      "label": "103/README.md",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "LXC 103 \u2014 Jellystat and Jellyseerr",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "103/readme.md",
+      "source_file": "docker/103/README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docker_103_readme_compose_services",
+      "label": "Compose services",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "LXC 103 \u2014 Jellystat and Jellyseerr",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "compose services",
+      "source_file": "docker/103/README.md",
+      "source_location": "L26"
+    },
+    {
+      "id": "docker_103_readme_lxc_103_jellystat_and_jellyseerr",
+      "label": "LXC 103 \u2014 Jellystat and Jellyseerr",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "LXC 103 \u2014 Jellystat and Jellyseerr",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "lxc 103 \u2014 jellystat and jellyseerr",
+      "source_file": "docker/103/README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docker_103_readme_lxc_definition",
+      "label": "LXC definition",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "LXC 103 \u2014 Jellystat and Jellyseerr",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "lxc definition",
+      "source_file": "docker/103/README.md",
+      "source_location": "L6"
+    },
+    {
+      "id": "docker_103_readme_operations",
+      "label": "Operations",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "LXC 103 \u2014 Jellystat and Jellyseerr",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "operations",
+      "source_file": "docker/103/README.md",
+      "source_location": "L38"
     },
     {
       "id": "scripts_move_anime_seasons",
@@ -2304,6 +2316,17 @@
       "weight": 1.0
     },
     {
+      "source": "docker_102_readme_active_compose_services",
+      "target": "docker_102_readme_romm_first_time_setup",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker/102/README.md",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
       "source": "docker_102_readme_lxc_102_arr_stack",
       "target": "docker_102_readme_active_compose_services",
       "relation": "contains",
@@ -2316,17 +2339,6 @@
     },
     {
       "source": "docker_102_readme_lxc_102_arr_stack",
-      "target": "docker_102_readme_operations",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docker/102/README.md",
-      "source_location": "L56",
-      "weight": 1.0
-    },
-    {
-      "source": "docker_102_readme_lxc_102_arr_stack",
       "target": "docker_102_readme_lxc_definition",
       "relation": "contains",
       "_origin": "ast",
@@ -2334,6 +2346,17 @@
       "confidence_score": 1.0,
       "source_file": "docker/102/README.md",
       "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "docker_102_readme_lxc_102_arr_stack",
+      "target": "docker_102_readme_operations",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker/102/README.md",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -3702,5 +3725,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "919087ac51b8cb995b217714ae4d8e132440254d"
+  "built_at_commit": "986e09ab00216dac57e3389a74d051c59a09390a"
 }

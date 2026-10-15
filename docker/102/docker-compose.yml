@@ -9,3 +9,4 @@ include:
   - path: "audiobookshelf/docker-compose.audiobookshelf.yml"
   - path: "shelfarr/docker-compose.shelfarr.yml"
   - path: "grimmory/docker-compose.grimmory.yml"
+  - path: "romm/docker-compose.romm.yml"
