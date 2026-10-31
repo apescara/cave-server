@@ -12,9 +12,9 @@ The Proxmox definition is [`iac/102.tf`](../../iac/102.tf):
 | Proxmox node | `cave` |
 | LXC name | `arr-stack` |
 | Privilege | Privileged, nesting enabled |
-| CPU / memory / swap | 2 cores / 1 GiB / 1 GiB |
+| CPU / memory / swap | 2 cores / 5 GiB / 2 GiB |
 | Network | `vmbr0`, DHCP for IPv4 and IPv6 |
-| Root filesystem | `local-lvm`, 8 GiB |
+| Root filesystem | `local-lvm`, 32 GiB |
 
 Mounts:
 

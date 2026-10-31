@@ -15,7 +15,7 @@ images can be repulled; the latter path was unreadable in LXC 102 during the
 first backup. The second job copies the repository from
 `/lake1t/data/cave-server`, including Compose files and `.env` files, while
 excluding migrated, stale app data directories. It also
-creates live logical dumps for Jellystat PostgreSQL and Grimmory MariaDB. It
+creates a live logical dump for Grimmory MariaDB. It
 copies the newest Immich database export made by Immich itself. A temporary
 ZFS snapshot provides a point-in-time source for the file copy, and is removed
 when the job ends. Generated Jellyfin cache, logs, and metadata, and Immich's

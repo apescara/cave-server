@@ -1,8 +1,8 @@
-# LXC 104 — Monitoring and service portal
+# LXC 104 — Service portal
 
-LXC 104 provides the local service dashboard, shared-storage browser, and
-automatic Docker image updates. Host-level metrics are collected by Telegraf
-installed directly in the LXC; Telegraf is not a container in this project.
+LXC 104 provides the local service dashboard and shared-storage browser.
+Guest metrics are available through Home Assistant VM 201 and its Proxmox
+integration.
 
 ## LXC definition
 
@@ -13,7 +13,7 @@ The Proxmox definition is [`iac/104.tf`](../../iac/104.tf):
 | Proxmox node | `cave` |
 | LXC name | `monitoring` |
 | Privilege | Privileged, nesting enabled |
-| CPU / memory / swap | 1 core / 512 MiB / 512 MiB |
+| CPU / memory / swap | 1 core / 768 MiB / 512 MiB |
 | Network | `vmbr0`, DHCP for IPv4 and IPv6 |
 | Root filesystem | `local-lvm`, 8 GiB |
 
@@ -30,12 +30,10 @@ Mounts:
 | --- | ---: | --- |
 | Homarr | `7575` | Service dashboard |
 | File Browser | `58080` | Browser for both shared data mounts |
-| Watchtower | — | Pulls and recreates updated images daily |
 | Dashdot | `3001` | Optional host dashboard; currently disabled |
 
-Homarr and Watchtower mount `/var/run/docker.sock`. This grants Docker API
-control to Watchtower and visibility to Homarr, so review those mounts before
-exposing the LXC beyond the trusted network. Homarr stores app data at
+Homarr mounts `/var/run/docker.sock` and can see containers in this LXC.
+Homarr stores app data at
 `/var/lib/cave-appdata/homarr/appdata`. File Browser stores its database and
 config at `/var/lib/cave-appdata/filebrowser/`, and exposes the lake and seagate
 mounts read/write through `/srv`.
@@ -55,6 +53,5 @@ docker compose ps
 docker compose logs --tail=100 SERVICE
 ```
 
-Telegraf checks are documented in the repository root README. The Dashdot
-Compose file is available for reference but is not included by the current
-entry point.
+Dashdot and Watchtower Compose files are available for reference but are not
+included by the current entry point.

@@ -32,10 +32,8 @@ cleanup() {
 }
 trap cleanup EXIT
 
-# Logical dumps make the active PostgreSQL and MariaDB data restorable without
+# Logical dumps make the active MariaDB data restorable without
 # depending on the crash consistency of a file-level database copy.
-pct exec 103 -- docker exec jellystat-db pg_dumpall -U postgres \
-  | gzip -1 >"${destination}/databases/jellystat.sql.gz"
 pct exec 102 -- docker exec 102-mariadb-1 sh -c \
   'exec mariadb-dump --single-transaction --user="$MYSQL_USER" --password="$MYSQL_PASSWORD" "$MYSQL_DATABASE"' \
   | gzip -1 >"${destination}/databases/grimmory.sql.gz"
@@ -68,9 +66,6 @@ rsync "${rsync_options[@]}" \
   --exclude='/docker/102/radarr/config/' \
   --exclude='/docker/102/shelfarr/data/' \
   --exclude='/docker/102/sonarr/config/' \
-  --exclude='/docker/103/jellyseerr/config/' \
-  --exclude='/docker/103/jellystat/postgres-data/' \
-  --exclude='/docker/103/jellystat/jellystat-backup-data/' \
   --exclude='/docker/104/homarr/appdata/' \
   --exclude='/docker/104/filebrowser/config/' \
   --exclude='/docker/104/filebrowser/database/' \

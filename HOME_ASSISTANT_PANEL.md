@@ -6,7 +6,7 @@ for administrators. The checked-in source is
 [`home-assistant/server-control.json`](home-assistant/server-control.json).
 
 The dashboard uses Home Assistant's official Proxmox VE integration. It shows
-the Proxmox host, running status for LXCs 100–107 and VM 201, CPU, memory,
+the Proxmox host, running status for LXCs 100–102, 104–105, 108 and VM 201, CPU, memory,
 root-disk usage, uptime, storage usage, and the most recent Proxmox guest
 backup result. The integration polls every 60 seconds. Some disk and backup
 entities were enabled manually because Home Assistant disables them by default.

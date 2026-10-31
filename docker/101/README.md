@@ -12,7 +12,7 @@ The Proxmox definition is [`iac/101.tf`](../../iac/101.tf):
 | Proxmox node | `cave` |
 | LXC name | `qbittorrent` |
 | Privilege | Privileged, nesting enabled |
-| CPU / memory / swap | 1 core / 512 MiB / 512 MiB |
+| CPU / memory / swap | 2 cores / 768 MiB / 512 MiB |
 | Network | `vmbr0`, DHCP for IPv4 and IPv6 |
 | Root filesystem | `local-lvm`, 8 GiB |
 

@@ -1,5 +1,5 @@
 resource "proxmox_lxc_guest" "immich" {
-  guest_id = 104
+  guest_id = 105
   name     = "immich"
   target_node  = "cave"
   password     = var.lxc_password
@@ -27,13 +27,13 @@ resource "proxmox_lxc_guest" "immich" {
         cores = 4
     }
 
-  memory = 8192
-  swap = 8192
+  memory = 5120
+  swap = 2048
 
   // Terraform will crash without rootfs defined
   root_mount  {
     storage = "local-lvm"
-    size    = "8G"
+    size    = "32G"
   }
 
   network {

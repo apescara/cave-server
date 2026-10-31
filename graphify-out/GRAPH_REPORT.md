@@ -1,17 +1,17 @@
-# Graph Report - cave-server  (2026-10-14)
+# Graph Report - cave-server  (2026-10-30)
 
 ## Corpus Check
-- 31 files · ~13,159 words
+- 30 files · ~11,260 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 9 file(s) not represented in the graph (top: (none) 7, .example 1, .conf 1)
 
 ## Summary
-- 147 nodes · 147 edges · 30 communities (16 shown, 14 thin omitted)
+- 137 nodes · 138 edges · 27 communities (15 shown, 12 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 3 edges (avg confidence: 0.88)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `986e09ab`
+- Built from commit: `67e41abc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -24,20 +24,17 @@
 - docker/102 Compose project
 - docker/101 Compose project
 - immich-server
-- jellystat
+- LXC 100 — Jellyfin
 - fix-perms.sh
-- setup-telegraf-lxcs.sh
 - Manual Docker image updates
 - Bookshelf service
 - prowlarr
-- jellyseerr
 - dashdot
 - homearr
 - watchtower
 - immich-machine-learning
 - seanime
 - LXC 105 — Immich
-- LXC 100 — Jellyfin
 - Migration plan VM 200 to multi-LXC architecture
 - BACKUPS.md
 - Terraform module: iac
@@ -45,12 +42,12 @@
 - AGENTS.md
 - backup-critical-data.sh
 - LXC 102 — Arr stack
-- LXC 103 — Jellystat and Jellyseerr
+- PLANTA.md
 
 ## God Nodes (most connected - your core abstractions)
-1. `Repository operational architecture` - 13 edges
-2. `Terraform module: iac` - 9 edges
-3. `var.lxc_password` - 7 edges
+1. `Repository operational architecture` - 12 edges
+2. `Terraform module: iac` - 8 edges
+3. `var.lxc_password` - 6 edges
 4. `move-anime-seasons.sh script` - 5 edges
 5. `Migration plan VM 200 to multi-LXC architecture` - 5 edges
 6. `radarr` - 5 edges
@@ -74,7 +71,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (30 total, 14 thin omitted)
+## Communities (27 total, 12 thin omitted)
 
 ### Community 0 - "Cave server architecture"
 Cohesion: 0.25
@@ -86,7 +83,7 @@ Nodes (7): check_id(), contains_id(), LOCK_FILE, REPO_ROOT, update-images.sh scr
 
 ### Community 2 - "Repository operational architecture"
 Cohesion: 0.12
-Nodes (15): Active Compose services, LXC 104 — Monitoring and service portal, LXC definition, Operations, Home Assistant server panel, Restore or update the dashboard, Maintenance, Private network share (+7 more)
+Nodes (15): Active Compose services, LXC 104 — Service portal, LXC definition, Operations, Home Assistant server panel, Restore or update the dashboard, Maintenance, Private network share (+7 more)
 
 ### Community 3 - "radarr"
 Cohesion: 0.52
@@ -108,13 +105,13 @@ Nodes (4): docker/101 Compose project, ProtonVPN Gluetun service, qBittorrent se
 Cohesion: 0.67
 Nodes (3): database, immich-server, redis
 
-### Community 20 - "LXC 105 — Immich"
-Cohesion: 0.33
-Nodes (5): Compose services, IaC issue to resolve, LXC 105 — Immich, LXC definition, Operations
-
-### Community 21 - "LXC 100 — Jellyfin"
+### Community 8 - "LXC 100 — Jellyfin"
 Cohesion: 0.40
 Nodes (4): Compose project, LXC 100 — Jellyfin, LXC definition, Operations
+
+### Community 20 - "LXC 105 — Immich"
+Cohesion: 0.33
+Nodes (5): Compose services, LXC 105 — Immich, LXC definition, Operations, Terraform state
 
 ### Community 22 - "Migration plan VM 200 to multi-LXC architecture"
 Cohesion: 0.29
@@ -125,8 +122,8 @@ Cohesion: 0.33
 Nodes (4): Backups, Check a backup, Rollback one service, SSD app data migration
 
 ### Community 24 - "Terraform module: iac"
-Cohesion: 0.13
-Nodes (13): Terraform module: iac, provider.proxmox, proxmox_lxc_guest.arr_stack, proxmox_lxc_guest.immich, proxmox_lxc_guest.jellyfin, proxmox_lxc_guest.jellystats, proxmox_lxc_guest.monitoring, proxmox_lxc_guest.qbittorrent (+5 more)
+Cohesion: 0.14
+Nodes (12): Terraform module: iac, provider.proxmox, proxmox_lxc_guest.arr_stack, proxmox_lxc_guest.immich, proxmox_lxc_guest.jellyfin, proxmox_lxc_guest.monitoring, proxmox_lxc_guest.qbittorrent, var.lxc_password (+4 more)
 
 ### Community 25 - "LXC 101 — qBittorrent"
 Cohesion: 0.40
@@ -136,25 +133,21 @@ Nodes (4): Compose project, LXC 101 — qBittorrent, LXC definition, Operations
 Cohesion: 0.33
 Nodes (5): Active Compose services, LXC 102 — Arr stack, LXC definition, Operations, RomM first-time setup
 
-### Community 29 - "LXC 103 — Jellystat and Jellyseerr"
-Cohesion: 0.40
-Nodes (4): Compose services, LXC 103 — Jellystat and Jellyseerr, LXC definition, Operations
-
 ## Knowledge Gaps
-- **67 isolated node(s):** `var.pm_api_token_id`, `var.pm_api_token_secret`, `backup-critical-data.sh script`, `fix-perms.sh script`, `season_rules` (+62 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 73 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **61 isolated node(s):** `var.pm_api_token_id`, `var.pm_api_token_secret`, `backup-critical-data.sh script`, `fix-perms.sh script`, `season_rules` (+56 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 67 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Repository operational architecture` connect `Repository operational architecture` to `LXC 105 — Immich`, `LXC 100 — Jellyfin`, `Migration plan VM 200 to multi-LXC architecture`, `LXC 101 — qBittorrent`, `LXC 102 — Arr stack`, `LXC 103 — Jellystat and Jellyseerr`?**
-  _High betweenness centrality (0.142) - this node is a cross-community bridge._
+- **Why does `Repository operational architecture` connect `Repository operational architecture` to `LXC 100 — Jellyfin`, `LXC 105 — Immich`, `Migration plan VM 200 to multi-LXC architecture`, `LXC 101 — qBittorrent`, `LXC 102 — Arr stack`?**
+  _High betweenness centrality (0.134) - this node is a cross-community bridge._
 - **Why does `Migration plan VM 200 to multi-LXC architecture` connect `Migration plan VM 200 to multi-LXC architecture` to `Repository operational architecture`?**
-  _High betweenness centrality (0.031) - this node is a cross-community bridge._
+  _High betweenness centrality (0.033) - this node is a cross-community bridge._
 - **What connects `var.pm_api_token_id`, `var.pm_api_token_secret`, `backup-critical-data.sh script` to the rest of the system?**
-  _67 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _61 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Repository operational architecture` be split into smaller, more focused modules?**
   _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
 - **Should `Terraform module: iac` be split into smaller, more focused modules?**
-  _Cohesion score 0.12554112554112554 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1368421052631579 - nodes in this community are weakly interconnected._

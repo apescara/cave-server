@@ -5,28 +5,28 @@ machine-learning jobs, Redis/Valkey, and PostgreSQL can be resource intensive.
 
 ## LXC definition
 
-The intended Proxmox definition is [`iac/105.tf`](../../iac/105.tf):
+The Proxmox definition is [`iac/105.tf`](../../iac/105.tf):
 
-| Property | Intended value |
+| Property | Value |
 | --- | --- |
 | Proxmox node | `cave` |
 | LXC name | `immich` |
 | Privilege | Privileged, nesting enabled |
-| CPU / memory / swap | 4 cores / 8 GiB / 8 GiB |
+| CPU / memory / swap | 4 cores / 5 GiB / 2 GiB |
 | Network | `vmbr0`, DHCP for IPv4 and IPv6 |
-| Root filesystem | `local-lvm`, 8 GiB |
+| Root filesystem | `local-lvm`, 32 GiB |
 
-Intended mounts:
+Mounts:
 
 | Host path | LXC path |
 | --- | --- |
 | `/lake1t/data` | `/mnt/lake1t` |
 | `/seagate4t/data` | `/mnt/seagate4t` |
 
-### IaC issue to resolve
+### Terraform state
 
-`iac/105.tf` currently declares `guest_id = 104`, which conflicts with the
-monitoring LXC. Confirm and correct this to `105` before applying Terraform.
+The local Terraform state does not contain LXC 105. Import the existing guest
+and review a refreshed plan before applying Terraform.
 
 ## Compose services
 

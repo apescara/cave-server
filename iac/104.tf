@@ -27,7 +27,7 @@ resource "proxmox_lxc_guest" "monitoring" {
         cores = 1
     }
 
-  memory = 512
+  memory = 768
   swap = 512
 
   // Terraform will crash without rootfs defined

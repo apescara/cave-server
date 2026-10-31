@@ -27,13 +27,13 @@ resource "proxmox_lxc_guest" "arr_stack" {
         cores = 2
     }
 
-  memory = 1024
-  swap = 1024
+  memory = 5120
+  swap = 2048
 
   // Terraform will crash without rootfs defined
   root_mount  {
     storage = "local-lvm"
-    size    = "8G"
+    size    = "32G"
   }
 
   network {

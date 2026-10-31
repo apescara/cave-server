@@ -39,7 +39,7 @@
                 },
                 {
                   "entity": "binary_sensor.cave_backup_status",
-              "name": "Backup health"
+                  "name": "Backup health"
                 },
                 {
                   "entity": "sensor.cave_last_backup",
@@ -76,24 +76,12 @@
                   "name": "102 \u00b7 Arr stack"
                 },
                 {
-                  "entity": "binary_sensor.jellystats_status",
-                  "name": "103 \u00b7 Jellystat / Seerr"
-                },
-                {
                   "entity": "binary_sensor.monitoring_status",
                   "name": "104 \u00b7 Monitoring / Homarr"
                 },
                 {
                   "entity": "binary_sensor.immich_status",
                   "name": "105 \u00b7 Immich"
-                },
-                {
-                  "entity": "binary_sensor.grafana_status",
-                  "name": "106 \u00b7 Grafana"
-                },
-                {
-                  "entity": "binary_sensor.influxdb_status",
-                  "name": "107 \u00b7 InfluxDB"
                 },
                 {
                   "entity": "binary_sensor.hoa_status",
@@ -290,42 +278,6 @@
           "cards": [
             {
               "type": "heading",
-              "heading": "103 \u00b7 Jellystat / Seerr",
-              "icon": "mdi:server"
-            },
-            {
-              "type": "entities",
-              "show_header_toggle": false,
-              "entities": [
-                {
-                  "entity": "binary_sensor.jellystats_status",
-                  "name": "Running"
-                },
-                {
-                  "entity": "sensor.jellystats_cpu_usage",
-                  "name": "CPU"
-                },
-                {
-                  "entity": "sensor.jellystats_memory_usage_percentage",
-                  "name": "Memory"
-                },
-                {
-                  "entity": "sensor.jellystats_disk_usage",
-                  "name": "Root disk"
-                },
-                {
-                  "entity": "sensor.jellystats_uptime",
-                  "name": "Uptime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "grid",
-          "cards": [
-            {
-              "type": "heading",
               "heading": "104 \u00b7 Monitoring / Homarr",
               "icon": "mdi:server"
             },
@@ -387,78 +339,6 @@
                 },
                 {
                   "entity": "sensor.immich_uptime",
-                  "name": "Uptime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "grid",
-          "cards": [
-            {
-              "type": "heading",
-              "heading": "106 \u00b7 Grafana",
-              "icon": "mdi:server"
-            },
-            {
-              "type": "entities",
-              "show_header_toggle": false,
-              "entities": [
-                {
-                  "entity": "binary_sensor.grafana_status",
-                  "name": "Running"
-                },
-                {
-                  "entity": "sensor.grafana_cpu_usage",
-                  "name": "CPU"
-                },
-                {
-                  "entity": "sensor.grafana_memory_usage_percentage",
-                  "name": "Memory"
-                },
-                {
-                  "entity": "sensor.grafana_disk_usage",
-                  "name": "Root disk"
-                },
-                {
-                  "entity": "sensor.grafana_uptime",
-                  "name": "Uptime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "grid",
-          "cards": [
-            {
-              "type": "heading",
-              "heading": "107 \u00b7 InfluxDB",
-              "icon": "mdi:server"
-            },
-            {
-              "type": "entities",
-              "show_header_toggle": false,
-              "entities": [
-                {
-                  "entity": "binary_sensor.influxdb_status",
-                  "name": "Running"
-                },
-                {
-                  "entity": "sensor.influxdb_cpu_usage",
-                  "name": "CPU"
-                },
-                {
-                  "entity": "sensor.influxdb_memory_usage_percentage",
-                  "name": "Memory"
-                },
-                {
-                  "entity": "sensor.influxdb_disk_usage",
-                  "name": "Root disk"
-                },
-                {
-                  "entity": "sensor.influxdb_uptime",
                   "name": "Uptime"
                 }
               ]

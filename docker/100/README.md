@@ -12,9 +12,9 @@ The Proxmox definition is [`iac/100.tf`](../../iac/100.tf):
 | Proxmox node | `cave` |
 | LXC name | `jellyfin` |
 | Privilege | Privileged, nesting enabled |
-| CPU / memory / swap | 8 cores / 8 GiB / 8 GiB |
+| CPU / memory / swap | 2 cores / 2 GiB / 1 GiB |
 | Network | `vmbr0`, DHCP for IPv4 and IPv6 |
-| Root filesystem | `local-lvm`, 8 GiB |
+| Root filesystem | `local-lvm`, 20 GiB |
 
 Mounts exposed by the LXC:
 

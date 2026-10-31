@@ -1,0 +1,61 @@
+{
+  "id": "planta_watering_alert",
+  "alias": "Planta - recordar riego",
+  "description": "Dracaena reflexa: initial soil-moisture threshold 25%, to calibrate against this pot. Alerts after 30 minutes below threshold or at 09:00 if still dry. Daytime only, maximum once per calendar day. Check top 5 cm before watering.",
+  "triggers": [
+    {
+      "trigger": "numeric_state",
+      "entity_id": "sensor.living_room_planta_humidity",
+      "below": 25,
+      "for": {
+        "minutes": 30
+      }
+    },
+    {
+      "trigger": "time",
+      "at": "09:00:00"
+    }
+  ],
+  "conditions": [
+    {
+      "condition": "numeric_state",
+      "entity_id": "sensor.living_room_planta_humidity",
+      "above": -1,
+      "below": 25
+    },
+    {
+      "condition": "time",
+      "after": "09:00:00",
+      "before": "21:00:00"
+    },
+    {
+      "condition": "template",
+      "value_template": "{{ this.attributes.last_triggered is none or as_local(this.attributes.last_triggered).date() < now().date() }}"
+    }
+  ],
+  "actions": [
+    {
+      "action": "notify.mobile_app_sm_s931b",
+      "continue_on_error": true,
+      "data": {
+        "title": "Planta: revisar riego 🌿",
+        "message": "La Dracaena reflexa tiene {{ states('sensor.living_room_planta_humidity') | float | round(0) }}% de humedad en el sustrato. Revisa los primeros 5 cm: si están secos, riega y deja escurrir. Si siguen húmedos, espera.",
+        "data": {
+          "tag": "planta_watering_alert"
+        }
+      }
+    },
+    {
+      "action": "notify.mobile_app_s25_ultra",
+      "continue_on_error": true,
+      "data": {
+        "title": "Planta: revisar riego 🌿",
+        "message": "La Dracaena reflexa tiene {{ states('sensor.living_room_planta_humidity') | float | round(0) }}% de humedad en el sustrato. Revisa los primeros 5 cm: si están secos, riega y deja escurrir. Si siguen húmedos, espera.",
+        "data": {
+          "tag": "planta_watering_alert"
+        }
+      }
+    }
+  ],
+  "mode": "single"
+}

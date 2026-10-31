@@ -5,7 +5,7 @@ set -Eeuo pipefail
 # each LXC at the same path.
 readonly REPO_ROOT="/mnt/lake1t/cave-server"
 readonly LOCK_FILE="/var/lock/cave-server-update-images.lock"
-readonly VALID_IDS=(100 101 102 103 104 105)
+readonly VALID_IDS=(100 101 102 104 105)
 
 usage() {
   cat <<'EOF'

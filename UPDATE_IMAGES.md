@@ -12,7 +12,7 @@ LXC, pulls configured images, recreates services, and prints their status.
 Validate configuration without changing anything:
 
 ```bash
-./update-images.sh --check 100 101 102 103 104 105
+./update-images.sh --check 100 101 102 104 105
 
 # Update every LXC, stopping only the failed LXC and reporting failures at end
 ./update-images.sh --all
@@ -34,11 +34,7 @@ project. Clean up only after identifying the exact objects to remove.
 
 ## Automatic updates
 
-`docker/104/watchtower/docker-compose.watchtower.yml` enables Watchtower with
-a 24-hour interval. This conflicts with the manual-update policy above. Until
-that is resolved, assume services may update automatically and check the
-Watchtower logs when an image changes unexpectedly:
-
-```bash
-pct exec 104 -- docker logs --tail=100 watchtower
-```
+Watchtower is not included in the active LXC 104 Compose project. It was
+disabled after its Docker API client became incompatible with the installed
+Docker daemon. Update images manually with `update-images.sh` and verify each
+stack after recreation.

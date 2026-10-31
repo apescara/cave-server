@@ -10,7 +10,6 @@ images and layers remain under `/var/lib/docker` on the guest root disk.
 | 100 | Jellyfin config, cache, logs |
 | 101 | qBittorrent config |
 | 102 | Prowlarr, Radarr, Sonarr, Bazarr, Shelfarr, Audiobookshelf, Grimmory data and MariaDB |
-| 103 | Seerr config, Jellystat data and PostgreSQL |
 | 104 | Homarr data, File Browser database and config |
 | 105 | Immich PostgreSQL (`DB_DATA_LOCATION` in its untracked `.env`) |
 

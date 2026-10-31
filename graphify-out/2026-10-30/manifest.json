@@ -1,0 +1,380 @@
+{
+  "iac/100.tf": {
+    "mtime": 1786760086.852487,
+    "seen": 1790297007.8181996,
+    "ast_hash": "68b1523a2599c4dfa640f05357859389",
+    "semantic_hash": ""
+  },
+  "iac/101.tf": {
+    "mtime": 1786760086.852487,
+    "seen": 1790297007.8182013,
+    "ast_hash": "afb7323a628e9f623561462c707981d3",
+    "semantic_hash": ""
+  },
+  "iac/102.tf": {
+    "mtime": 1786760086.853487,
+    "seen": 1790297007.8182023,
+    "ast_hash": "645b40b79ba87b456331096dfa1e62be",
+    "semantic_hash": ""
+  },
+  "iac/103.tf": {
+    "mtime": 1786760086.853487,
+    "seen": 1790297007.8182032,
+    "ast_hash": "b1092f4d5467c63e1e58b76567f24215",
+    "semantic_hash": ""
+  },
+  "iac/104.tf": {
+    "mtime": 1786760086.853487,
+    "seen": 1790297007.818204,
+    "ast_hash": "facea824539686fc662b74f4afffb7dd",
+    "semantic_hash": ""
+  },
+  "iac/105.tf": {
+    "mtime": 1786760086.853487,
+    "seen": 1790297007.8182046,
+    "ast_hash": "1845d2448679b952102f71ea6907c26f",
+    "semantic_hash": ""
+  },
+  "iac/main.tf": {
+    "mtime": 1786760086.853487,
+    "seen": 1790297007.8182054,
+    "ast_hash": "20bf4e7330c184cc0779541a024e3b21",
+    "semantic_hash": ""
+  },
+  "iac/providers.tf": {
+    "mtime": 1786760086.853487,
+    "seen": 1790297007.8182063,
+    "ast_hash": "58e66e14ca4099a13778441fc8ea85f7",
+    "semantic_hash": ""
+  },
+  "iac/variables.tf": {
+    "mtime": 1786760086.853487,
+    "seen": 1790297007.818207,
+    "ast_hash": "d28f9e0c9b6647ecf69f93d0f77b7f84",
+    "semantic_hash": ""
+  },
+  "scripts/fix-perms.sh": {
+    "mtime": 1786764225.180185,
+    "seen": 1790296965.0695446,
+    "ast_hash": "2ded2b5ec2d236e1581f04fc9db1c1a5",
+    "semantic_hash": "2ded2b5ec2d236e1581f04fc9db1c1a5"
+  },
+  "scripts/setup-telegraf-lxcs.sh": {
+    "mtime": 1786766230.7832088,
+    "seen": 1790296965.0695493,
+    "ast_hash": "c7915341a5301ebb3b57cb2fa11fea41",
+    "semantic_hash": "c7915341a5301ebb3b57cb2fa11fea41"
+  },
+  "scripts/update-images.sh": {
+    "mtime": 1786764225.180185,
+    "seen": 1790296965.069551,
+    "ast_hash": "e47cfda0c1c3919836e1f97acdb1fb82",
+    "semantic_hash": "e47cfda0c1c3919836e1f97acdb1fb82"
+  },
+  "GEMINI.md": {
+    "mtime": 1786760086.8004875,
+    "seen": 1790296965.0695565,
+    "ast_hash": "289ee9145ae70034b36d1f0efbf68969",
+    "semantic_hash": "289ee9145ae70034b36d1f0efbf68969"
+  },
+  "MIGRATION.md": {
+    "mtime": 1786760086.8014874,
+    "seen": 1790296965.069558,
+    "ast_hash": "945f34d8637f178b3a4c811891c0612d",
+    "semantic_hash": "945f34d8637f178b3a4c811891c0612d"
+  },
+  "README.md": {
+    "mtime": 1792022634.863062,
+    "seen": 1792022668.62869,
+    "ast_hash": "8304e439a674ebfe0b8815d5793f4c97",
+    "semantic_hash": ""
+  },
+  "UPDATE_IMAGES.md": {
+    "mtime": 1792796775.8449376,
+    "seen": 1792796781.0317402,
+    "ast_hash": "3f5aea52b5a3d24fb76cb97cfb2a0690",
+    "semantic_hash": ""
+  },
+  "docker/100/docker-compose.yml": {
+    "mtime": 1786760086.9264865,
+    "seen": 1790296965.0695646,
+    "ast_hash": "1a03bb0476e54b86c017c82e5c431c82",
+    "semantic_hash": "1a03bb0476e54b86c017c82e5c431c82"
+  },
+  "docker/100/jellyfin/docker-compose.jellyfin.yml": {
+    "mtime": 1790299852.8521543,
+    "seen": 1790300646.5108423,
+    "ast_hash": "814211b5da339b83f1511be56075477e",
+    "semantic_hash": ""
+  },
+  "docker/101/docker-compose.yml": {
+    "mtime": 1786760086.9274864,
+    "seen": 1790296965.0695693,
+    "ast_hash": "2c80a0a304333ff18c04a587480800be",
+    "semantic_hash": "2c80a0a304333ff18c04a587480800be"
+  },
+  "docker/101/protonvpn/docker-compose.protonvpn.yml": {
+    "mtime": 1786760086.9284863,
+    "seen": 1790296965.0695708,
+    "ast_hash": "8bd98c79f7fce32e265e8dd46adda353",
+    "semantic_hash": "8bd98c79f7fce32e265e8dd46adda353"
+  },
+  "docker/101/qbittorrent/docker-compose.qbittorrent.yml": {
+    "mtime": 1790299852.8521543,
+    "seen": 1790300646.5108464,
+    "ast_hash": "16e68dd07468cda9d311307855b8190a",
+    "semantic_hash": ""
+  },
+  "docker/101/transmission/docker-compose.transmission.yml": {
+    "mtime": 1786760086.9274864,
+    "seen": 1790296965.0695736,
+    "ast_hash": "8fffd3894fddfd8f907ed3f6e732d9ca",
+    "semantic_hash": "8fffd3894fddfd8f907ed3f6e732d9ca"
+  },
+  "docker/102/audiobookshelf/docker-compose.audiobookshelf.yml": {
+    "mtime": 1790299852.8521543,
+    "seen": 1790300646.5108497,
+    "ast_hash": "f83b2b68e54a950e66262fda440ef070",
+    "semantic_hash": ""
+  },
+  "docker/102/bazarr/docker-compose.bazarr.yml": {
+    "mtime": 1790299852.8531542,
+    "seen": 1790300646.510851,
+    "ast_hash": "42da912b3676fb80c9fa5b7c416bd7f9",
+    "semantic_hash": ""
+  },
+  "docker/102/bookshelf/docker-compose.bookshelf.yml": {
+    "mtime": 1786760086.9314864,
+    "seen": 1790296965.0695798,
+    "ast_hash": "de928a118a842f610a04c40f70a7e4a5",
+    "semantic_hash": "de928a118a842f610a04c40f70a7e4a5"
+  },
+  "docker/102/docker-compose.yml": {
+    "mtime": 1792022634.862062,
+    "seen": 1792022668.6287098,
+    "ast_hash": "b741d46c02a815b489e51a5c466ff0dd",
+    "semantic_hash": ""
+  },
+  "docker/102/flaresolverr/docker-compose.flaresolverr.yml": {
+    "mtime": 1786760086.9304864,
+    "seen": 1790296965.069583,
+    "ast_hash": "ac5304dabcc0fb0f9f08d171bf55cda0",
+    "semantic_hash": "ac5304dabcc0fb0f9f08d171bf55cda0"
+  },
+  "docker/102/grimmory/docker-compose.grimmory.yml": {
+    "mtime": 1790299852.8531542,
+    "seen": 1790300646.5108552,
+    "ast_hash": "62ffa22551b1de503e16400a3fcd6c24",
+    "semantic_hash": ""
+  },
+  "docker/102/lazylibrarian/docker-compose.lazylibrarian.yml": {
+    "mtime": 1786760086.9304864,
+    "seen": 1790296965.069586,
+    "ast_hash": "6d8dd6a712ac70f6795a142d56aeffe6",
+    "semantic_hash": "6d8dd6a712ac70f6795a142d56aeffe6"
+  },
+  "docker/102/prowlarr/docker-compose.prowlarr.yml": {
+    "mtime": 1790299852.8531542,
+    "seen": 1790300646.5108569,
+    "ast_hash": "8ebaed84d5bff56265625dfc186104ad",
+    "semantic_hash": ""
+  },
+  "docker/102/radarr/docker-compose.radarr.yml": {
+    "mtime": 1790299852.8531542,
+    "seen": 1790300646.510858,
+    "ast_hash": "58863e501e639dbd4b71366afd9f6fad",
+    "semantic_hash": ""
+  },
+  "docker/102/shelfarr/docker-compose.shelfarr.yml": {
+    "mtime": 1790299852.8531542,
+    "seen": 1790300646.510859,
+    "ast_hash": "8fcc39f8044418019f336a499fbfa278",
+    "semantic_hash": ""
+  },
+  "docker/102/sonarr/docker-compose.sonarr.yml": {
+    "mtime": 1790299852.8531542,
+    "seen": 1790300646.51086,
+    "ast_hash": "a83c98cbe1c1eb7bf6bf0dfb12c11154",
+    "semantic_hash": ""
+  },
+  "docker/103/jellyseerr/docker-compose.jellyseerr.yml": {
+    "mtime": 1790299852.854154,
+    "seen": 1790300646.5108628,
+    "ast_hash": "86f7bde64a85237b17b9d275de1e8470",
+    "semantic_hash": ""
+  },
+  "docker/103/jellystat/docker-compose.jellystat.yml": {
+    "mtime": 1790299852.854154,
+    "seen": 1790300646.5108638,
+    "ast_hash": "b069162aa387af98d3c62e77296cc19a",
+    "semantic_hash": ""
+  },
+  "docker/104/dashdot/docker-compose.dashdot.yml": {
+    "mtime": 1786760086.9324863,
+    "seen": 1790296965.0696018,
+    "ast_hash": "682857324a474a519ec07390bf06ec3a",
+    "semantic_hash": "682857324a474a519ec07390bf06ec3a"
+  },
+  "docker/104/filebrowser/docker-compose.filebrowser.yml": {
+    "mtime": 1790299852.854154,
+    "seen": 1790300646.510868,
+    "ast_hash": "f5786095216869b4636802165c929c7f",
+    "semantic_hash": ""
+  },
+  "docker/104/homarr/docker-compose.homarr.yml": {
+    "mtime": 1790299852.854154,
+    "seen": 1790300646.5108688,
+    "ast_hash": "f232558155131328dda8beb1cbbad619",
+    "semantic_hash": ""
+  },
+  "docker/104/watchtower/docker-compose.watchtower.yml": {
+    "mtime": 1786760086.9334865,
+    "seen": 1790296965.0696073,
+    "ast_hash": "ea6ecd9f04c69d8a07470aa04dcd1504",
+    "semantic_hash": "ea6ecd9f04c69d8a07470aa04dcd1504"
+  },
+  "docker/105/immich/docker-compose.immich.yml": {
+    "mtime": 1786760086.9254866,
+    "seen": 1790296965.0696115,
+    "ast_hash": "476a76468ce38b0690b73dff881826ba",
+    "semantic_hash": "476a76468ce38b0690b73dff881826ba"
+  },
+  "media/seanime/docker-compose.seanime.yml": {
+    "mtime": 1786760086.9244864,
+    "seen": 1790296965.0696144,
+    "ast_hash": "3f5484eafebf26fef528f6c6051c5785",
+    "semantic_hash": "3f5484eafebf26fef528f6c6051c5785"
+  },
+  "AGENTS.md": {
+    "mtime": 1787442536.1711116,
+    "seen": 1790296965.0695531,
+    "ast_hash": "6a47d64fcc136324ca395065a707ef76",
+    "semantic_hash": ""
+  },
+  "docker/100/README.md": {
+    "mtime": 1790299852.8521543,
+    "seen": 1790300646.5108397,
+    "ast_hash": "3e27778de922f4ea28e2871fabe8329f",
+    "semantic_hash": ""
+  },
+  "docker/101/README.md": {
+    "mtime": 1790299852.8521543,
+    "seen": 1790300646.510843,
+    "ast_hash": "d3479a923a8e93369e292971204029c5",
+    "semantic_hash": ""
+  },
+  "docker/102/README.md": {
+    "mtime": 1792024589.7956054,
+    "seen": 1792024623.6108022,
+    "ast_hash": "3c797d5ede26bfd4ce37a51eabb18fb7",
+    "semantic_hash": ""
+  },
+  "docker/103/README.md": {
+    "mtime": 1790299852.8531542,
+    "seen": 1790300646.5108607,
+    "ast_hash": "c07d99d3431f374314b23562bbb56492",
+    "semantic_hash": ""
+  },
+  "docker/103/docker-compose.yml": {
+    "mtime": 1786760086.9264865,
+    "seen": 1790296965.069595,
+    "ast_hash": "48109cefe882c0dddf61b02dfe1d7912",
+    "semantic_hash": ""
+  },
+  "docker/104/README.md": {
+    "mtime": 1790300611.3401403,
+    "seen": 1790300646.510865,
+    "ast_hash": "55c82f00ef58caccf65541416e5c6824",
+    "semantic_hash": ""
+  },
+  "docker/104/docker-compose.yml": {
+    "mtime": 1792796578.4713295,
+    "seen": 1792796781.0317721,
+    "ast_hash": "ea34ddb92178de1b640ef8dc02ac60a9",
+    "semantic_hash": ""
+  },
+  "docker/105/README.md": {
+    "mtime": 1790299852.854154,
+    "seen": 1790300646.5108707,
+    "ast_hash": "97840712b440d81de832c5d461e760ef",
+    "semantic_hash": ""
+  },
+  "docker/105/docker-compose.yml": {
+    "mtime": 1786760086.9254866,
+    "seen": 1790296965.0696104,
+    "ast_hash": "ad4b1e05e8be6f0a5f2159f7ef057145",
+    "semantic_hash": ""
+  },
+  "media/docker-compose.yml": {
+    "mtime": 1786760086.9244864,
+    "seen": 1790296965.069613,
+    "ast_hash": "44c1e626166f81085258801559af0bd4",
+    "semantic_hash": ""
+  },
+  "scripts/move-anime-seasons.sh": {
+    "mtime": 1787442536.2351112,
+    "seen": 1790296965.069547,
+    "ast_hash": "66ec86baa0324115490e97695018eac2",
+    "semantic_hash": ""
+  },
+  ".codex/hooks.json": {
+    "mtime": 1790296987.6109533,
+    "seen": 1790297007.818196,
+    "ast_hash": "05935c0919496bb0c417d1d59d36442d",
+    "semantic_hash": ""
+  },
+  "scripts/backup-critical-data.sh": {
+    "mtime": 1790299852.868154,
+    "seen": 1790300646.5108252,
+    "ast_hash": "cecd7c1ad3e14fc5ff95877a1b748841",
+    "semantic_hash": ""
+  },
+  "BACKUPS.md": {
+    "mtime": 1790299852.851154,
+    "seen": 1790300646.5108323,
+    "ast_hash": "9dfeeb1dd5da6ebeb70504e8dc65a10f",
+    "semantic_hash": ""
+  },
+  "home-assistant/server-control.json": {
+    "mtime": 1790300688.2146294,
+    "seen": 1790300755.5027556,
+    "ast_hash": "c42bfb6df20aa1c5b1ce03ff9e8d2975",
+    "semantic_hash": ""
+  },
+  "HOME_ASSISTANT_PANEL.md": {
+    "mtime": 1790300722.3944023,
+    "seen": 1790300755.5027783,
+    "ast_hash": "c5ce37cf8b0c19c30a194f858a96346f",
+    "semantic_hash": ""
+  },
+  "SSD_APPDATA.md": {
+    "mtime": 1790299852.851154,
+    "seen": 1790300646.5108376,
+    "ast_hash": "93a05b8bf04eb536ec07cade7f370c4d",
+    "semantic_hash": ""
+  },
+  "nas/README.md": {
+    "mtime": 1790811102.7170124,
+    "seen": 1792022668.628742,
+    "ast_hash": "037d53ef15b0337a2bc5dc37e46c24d3",
+    "semantic_hash": ""
+  },
+  "docker/102/romm/docker-compose.romm.yml": {
+    "mtime": 1792024589.7956054,
+    "seen": 1792024623.6108184,
+    "ast_hash": "40fa4139ed665765f0b3f90649dea81c",
+    "semantic_hash": ""
+  },
+  "home-assistant/planta-watering-alert.json": {
+    "mtime": 1793138716.0573437,
+    "seen": 1793138761.8289194,
+    "ast_hash": "6964754cf172f6a99ee3fa49c2c572ae",
+    "semantic_hash": ""
+  },
+  "home-assistant/PLANTA.md": {
+    "mtime": 1793138760.567103,
+    "seen": 1793138761.828981,
+    "ast_hash": "708f0b70780eccbddcf717f1ce0364e6",
+    "semantic_hash": ""
+  }
+}

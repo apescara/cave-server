@@ -24,16 +24,16 @@ resource "proxmox_lxc_guest" "jellyfin" {
     }
 
   cpu {
-        cores = 8
+        cores = 2
     }
 
-  memory = 8192
-  swap = 8192
+  memory = 2048
+  swap = 1024
 
   // Terraform will crash without rootfs defined
   root_mount  {
     storage = "local-lvm"
-    size    = "8G"
+    size    = "20G"
   }
 
   network {
