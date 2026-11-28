@@ -30,6 +30,7 @@ Mounts:
 | --- | ---: | --- |
 | Homarr | `7575` | Service dashboard |
 | File Browser | `58080` | Browser for both shared data mounts |
+| Obsidian CouchDB | `5984` on `192.168.100.92` | [Self-hosted LiveSync](obsidian/README.md) for Macs and Android |
 | Dashdot | `3001` | Optional host dashboard; currently disabled |
 
 Homarr mounts `/var/run/docker.sock` and can see containers in this LXC.

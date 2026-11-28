@@ -28,6 +28,12 @@ a full copy of `lake1t`. Data already on `seagate4t` is not protected from a
 failure of that disk. Use an external disk, NAS, or Proxmox Backup Server for
 complete independent protection.
 
+Obsidian LiveSync data and configuration in LXC 104 live under
+`/var/lib/cave-appdata/obsidian` and are included in the guest backup. Its local
+`.env` and `.env.client` files are included in the repository backup. Keep the
+client-side encryption passphrase separately; neither backup can recover it.
+See [Obsidian setup and recovery](docker/104/obsidian/README.md).
+
 ## Check a backup
 
 ```bash

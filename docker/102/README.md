@@ -43,6 +43,12 @@ The entry point includes the following files:
 | RomM | `8080` | ROM library and game management |
 | `romm-db` | internal | Dedicated RomM MariaDB database |
 
+Shelfarr stages large audiobook uploads at `/rails/tmp/uploads`, backed by
+`/mnt/lake1t/shelfarr/tmp-uploads` on the large lake1t dataset. Its database
+and application state remain under `/var/lib/cave-appdata/shelfarr/data` on the
+LXC root disk. Keep the upload mount in place: staging several audiobooks on
+the 32 GiB root disk can fill it and stall other services in LXC 102.
+
 The Compose entry point is `docker-compose.yml`. `bookshelf` and
 `lazylibrarian` have Compose files but are commented out and are not active.
 

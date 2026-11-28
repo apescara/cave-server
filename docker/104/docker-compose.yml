@@ -2,3 +2,4 @@ include:
   - path: "homarr/docker-compose.homarr.yml"
   # - path: "dashdot/docker-compose.dashdot.yml"
   - path: "filebrowser/docker-compose.filebrowser.yml"
+  - path: "obsidian/docker-compose.obsidian.yml"

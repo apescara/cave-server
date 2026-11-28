@@ -1,38 +1,32 @@
 {
   "iac/100.tf": {
-    "mtime": 1786760086.852487,
-    "seen": 1790297007.8181996,
-    "ast_hash": "68b1523a2599c4dfa640f05357859389",
+    "mtime": 1793413035.8432205,
+    "seen": 1793413141.5801144,
+    "ast_hash": "a14adc87b26afd18552ccb0f379a2411",
     "semantic_hash": ""
   },
   "iac/101.tf": {
-    "mtime": 1786760086.852487,
-    "seen": 1790297007.8182013,
-    "ast_hash": "afb7323a628e9f623561462c707981d3",
+    "mtime": 1793413035.8432205,
+    "seen": 1793413141.5801163,
+    "ast_hash": "92df9bbf9f888a69ce6623ef0c7f06b6",
     "semantic_hash": ""
   },
   "iac/102.tf": {
-    "mtime": 1786760086.853487,
-    "seen": 1790297007.8182023,
-    "ast_hash": "645b40b79ba87b456331096dfa1e62be",
-    "semantic_hash": ""
-  },
-  "iac/103.tf": {
-    "mtime": 1786760086.853487,
-    "seen": 1790297007.8182032,
-    "ast_hash": "b1092f4d5467c63e1e58b76567f24215",
+    "mtime": 1793413035.8432205,
+    "seen": 1793413141.5801172,
+    "ast_hash": "4f5b522f2274e984bd5af9e43fcfe9cf",
     "semantic_hash": ""
   },
   "iac/104.tf": {
-    "mtime": 1786760086.853487,
-    "seen": 1790297007.818204,
-    "ast_hash": "facea824539686fc662b74f4afffb7dd",
+    "mtime": 1793413035.8432205,
+    "seen": 1793413141.5801182,
+    "ast_hash": "db2193a4e1763f6a096f1c0ea0c4b464",
     "semantic_hash": ""
   },
   "iac/105.tf": {
-    "mtime": 1786760086.853487,
-    "seen": 1790297007.8182046,
-    "ast_hash": "1845d2448679b952102f71ea6907c26f",
+    "mtime": 1793413035.8432205,
+    "seen": 1793413141.5801194,
+    "ast_hash": "48202275a398150db1e2811e229df4f1",
     "semantic_hash": ""
   },
   "iac/main.tf": {
@@ -54,22 +48,16 @@
     "semantic_hash": ""
   },
   "scripts/fix-perms.sh": {
-    "mtime": 1786764225.180185,
-    "seen": 1790296965.0695446,
-    "ast_hash": "2ded2b5ec2d236e1581f04fc9db1c1a5",
-    "semantic_hash": "2ded2b5ec2d236e1581f04fc9db1c1a5"
-  },
-  "scripts/setup-telegraf-lxcs.sh": {
-    "mtime": 1786766230.7832088,
-    "seen": 1790296965.0695493,
-    "ast_hash": "c7915341a5301ebb3b57cb2fa11fea41",
-    "semantic_hash": "c7915341a5301ebb3b57cb2fa11fea41"
+    "mtime": 1793413035.8442206,
+    "seen": 1793413141.5801258,
+    "ast_hash": "eb62b6ba719b4a185acc7409d3e337b0",
+    "semantic_hash": ""
   },
   "scripts/update-images.sh": {
-    "mtime": 1786764225.180185,
-    "seen": 1790296965.069551,
-    "ast_hash": "e47cfda0c1c3919836e1f97acdb1fb82",
-    "semantic_hash": "e47cfda0c1c3919836e1f97acdb1fb82"
+    "mtime": 1793413035.8432205,
+    "seen": 1793413141.5801277,
+    "ast_hash": "72e0007d347347337e25d1344ebfa698",
+    "semantic_hash": ""
   },
   "GEMINI.md": {
     "mtime": 1786760086.8004875,
@@ -84,15 +72,15 @@
     "semantic_hash": "945f34d8637f178b3a4c811891c0612d"
   },
   "README.md": {
-    "mtime": 1792022634.863062,
-    "seen": 1792022668.62869,
-    "ast_hash": "8304e439a674ebfe0b8815d5793f4c97",
+    "mtime": 1793413134.0445428,
+    "seen": 1793413141.5801344,
+    "ast_hash": "dcb1b7328a610e52e81fee1e75b74cb5",
     "semantic_hash": ""
   },
   "UPDATE_IMAGES.md": {
-    "mtime": 1792796775.8449376,
-    "seen": 1792796781.0317402,
-    "ast_hash": "3f5aea52b5a3d24fb76cb97cfb2a0690",
+    "mtime": 1793413035.8442206,
+    "seen": 1793413141.5801363,
+    "ast_hash": "12193037c0bfc9ed3fbf3d4415da3dfe",
     "semantic_hash": ""
   },
   "docker/100/docker-compose.yml": {
@@ -197,18 +185,6 @@
     "ast_hash": "a83c98cbe1c1eb7bf6bf0dfb12c11154",
     "semantic_hash": ""
   },
-  "docker/103/jellyseerr/docker-compose.jellyseerr.yml": {
-    "mtime": 1790299852.854154,
-    "seen": 1790300646.5108628,
-    "ast_hash": "86f7bde64a85237b17b9d275de1e8470",
-    "semantic_hash": ""
-  },
-  "docker/103/jellystat/docker-compose.jellystat.yml": {
-    "mtime": 1790299852.854154,
-    "seen": 1790300646.5108638,
-    "ast_hash": "b069162aa387af98d3c62e77296cc19a",
-    "semantic_hash": ""
-  },
   "docker/104/dashdot/docker-compose.dashdot.yml": {
     "mtime": 1786760086.9324863,
     "seen": 1790296965.0696018,
@@ -252,39 +228,27 @@
     "semantic_hash": ""
   },
   "docker/100/README.md": {
-    "mtime": 1790299852.8521543,
-    "seen": 1790300646.5108397,
-    "ast_hash": "3e27778de922f4ea28e2871fabe8329f",
+    "mtime": 1793413085.0138812,
+    "seen": 1793413141.5801373,
+    "ast_hash": "f01ddb2572c23b2cac6363f183a07ac4",
     "semantic_hash": ""
   },
   "docker/101/README.md": {
-    "mtime": 1790299852.8521543,
-    "seen": 1790300646.510843,
-    "ast_hash": "d3479a923a8e93369e292971204029c5",
+    "mtime": 1793413085.0138812,
+    "seen": 1793413141.5801406,
+    "ast_hash": "168ac3034437b412ccf028cbaa7d4109",
     "semantic_hash": ""
   },
   "docker/102/README.md": {
-    "mtime": 1792024589.7956054,
-    "seen": 1792024623.6108022,
-    "ast_hash": "3c797d5ede26bfd4ce37a51eabb18fb7",
-    "semantic_hash": ""
-  },
-  "docker/103/README.md": {
-    "mtime": 1790299852.8531542,
-    "seen": 1790300646.5108607,
-    "ast_hash": "c07d99d3431f374314b23562bbb56492",
-    "semantic_hash": ""
-  },
-  "docker/103/docker-compose.yml": {
-    "mtime": 1786760086.9264865,
-    "seen": 1790296965.069595,
-    "ast_hash": "48109cefe882c0dddf61b02dfe1d7912",
+    "mtime": 1793413085.0138812,
+    "seen": 1793413141.5801458,
+    "ast_hash": "c3143f45fe0354f2917cdee54add0e6c",
     "semantic_hash": ""
   },
   "docker/104/README.md": {
-    "mtime": 1790300611.3401403,
-    "seen": 1790300646.510865,
-    "ast_hash": "55c82f00ef58caccf65541416e5c6824",
+    "mtime": 1793413134.0445428,
+    "seen": 1793413141.5801606,
+    "ast_hash": "4b7ab0d02d2ac74b47482056bb9da15f",
     "semantic_hash": ""
   },
   "docker/104/docker-compose.yml": {
@@ -294,9 +258,9 @@
     "semantic_hash": ""
   },
   "docker/105/README.md": {
-    "mtime": 1790299852.854154,
-    "seen": 1790300646.5108707,
-    "ast_hash": "97840712b440d81de832c5d461e760ef",
+    "mtime": 1793413134.0445428,
+    "seen": 1793413141.5801666,
+    "ast_hash": "6cd4f9f54e86c9f11f2a470fc3d3c932",
     "semantic_hash": ""
   },
   "docker/105/docker-compose.yml": {
@@ -324,33 +288,33 @@
     "semantic_hash": ""
   },
   "scripts/backup-critical-data.sh": {
-    "mtime": 1790299852.868154,
-    "seen": 1790300646.5108252,
-    "ast_hash": "cecd7c1ad3e14fc5ff95877a1b748841",
+    "mtime": 1793413000.6654217,
+    "seen": 1793413141.5801246,
+    "ast_hash": "54624f6eac8ecc101853a82ceb24978a",
     "semantic_hash": ""
   },
   "BACKUPS.md": {
-    "mtime": 1790299852.851154,
-    "seen": 1790300646.5108323,
-    "ast_hash": "9dfeeb1dd5da6ebeb70504e8dc65a10f",
+    "mtime": 1793413035.8442206,
+    "seen": 1793413141.58013,
+    "ast_hash": "f8484dab4248f916bed64a162ac5c12a",
     "semantic_hash": ""
   },
   "home-assistant/server-control.json": {
-    "mtime": 1790300688.2146294,
-    "seen": 1790300755.5027556,
-    "ast_hash": "c42bfb6df20aa1c5b1ce03ff9e8d2975",
+    "mtime": 1793413040.855186,
+    "seen": 1793413141.5801122,
+    "ast_hash": "287b2dabf5aed217a68c414b5c06b4c5",
     "semantic_hash": ""
   },
   "HOME_ASSISTANT_PANEL.md": {
-    "mtime": 1790300722.3944023,
-    "seen": 1790300755.5027783,
-    "ast_hash": "c5ce37cf8b0c19c30a194f858a96346f",
+    "mtime": 1793413035.8442206,
+    "seen": 1793413141.580132,
+    "ast_hash": "7ef0474225f0405429c4c1655611dd48",
     "semantic_hash": ""
   },
   "SSD_APPDATA.md": {
-    "mtime": 1790299852.851154,
-    "seen": 1790300646.5108376,
-    "ast_hash": "93a05b8bf04eb536ec07cade7f370c4d",
+    "mtime": 1793413035.8442206,
+    "seen": 1793413141.5801353,
+    "ast_hash": "82acf061106a36d74ba24a2340321143",
     "semantic_hash": ""
   },
   "nas/README.md": {

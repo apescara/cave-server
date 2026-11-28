@@ -1,0 +1,26 @@
+services:
+  obsidian:
+    image: couchdb:3.5.3
+    container_name: obsidian-couchdb
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      ERL_FLAGS: '+S 1:1 +A 4'
+    ports:
+      - '192.168.100.92:5984:5984'
+    volumes:
+      - /var/lib/cave-appdata/obsidian/data:/opt/couchdb/data
+      - /var/lib/cave-appdata/obsidian/etc:/opt/couchdb/etc/local.d
+    mem_limit: 256m
+    healthcheck:
+      test: ['CMD-SHELL', 'curl -fsS -u "$${COUCHDB_USER}:$${COUCHDB_PASSWORD}" http://127.0.0.1:5984/_up >/dev/null']
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: '10m'
+        max-file: '3'

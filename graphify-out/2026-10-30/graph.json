@@ -15,8 +15,8 @@
         "password": "[redacted]",
         "privileged": true,
         "start_at_node_boot": true,
-        "memory": 8192,
-        "swap": 8192
+        "memory": 2048,
+        "swap": 1024
       },
       "community": 24,
       "community_name": "Terraform module: iac",
@@ -37,7 +37,7 @@
         "password": "[redacted]",
         "privileged": true,
         "start_at_node_boot": true,
-        "memory": 512,
+        "memory": 768,
         "swap": 512
       },
       "community": 24,
@@ -59,36 +59,14 @@
         "password": "[redacted]",
         "privileged": true,
         "start_at_node_boot": true,
-        "memory": 1024,
-        "swap": 1024
+        "memory": 5120,
+        "swap": 2048
       },
       "community": 24,
       "community_name": "Terraform module: iac",
       "file_type": "code",
       "norm_label": "proxmox_lxc_guest.arr_stack",
       "source_file": "iac/102.tf",
-      "source_location": "L1"
-    },
-    {
-      "id": "terraform_iac_e914d68f72dbeaa2_proxmox_lxc_guest_jellystats",
-      "label": "proxmox_lxc_guest.jellystats",
-      "_origin": "ast",
-      "_terraform_directory": "iac",
-      "attributes": {
-        "guest_id": 103,
-        "name": "jellystats",
-        "target_node": "cave",
-        "password": "[redacted]",
-        "privileged": true,
-        "start_at_node_boot": true,
-        "memory": 512,
-        "swap": 512
-      },
-      "community": 24,
-      "community_name": "Terraform module: iac",
-      "file_type": "code",
-      "norm_label": "proxmox_lxc_guest.jellystats",
-      "source_file": "iac/103.tf",
       "source_location": "L1"
     },
     {
@@ -103,7 +81,7 @@
         "password": "[redacted]",
         "privileged": true,
         "start_at_node_boot": true,
-        "memory": 512,
+        "memory": 768,
         "swap": 512
       },
       "community": 24,
@@ -119,14 +97,14 @@
       "_origin": "ast",
       "_terraform_directory": "iac",
       "attributes": {
-        "guest_id": 104,
+        "guest_id": 105,
         "name": "immich",
         "target_node": "cave",
         "password": "[redacted]",
         "privileged": true,
         "start_at_node_boot": true,
-        "memory": 8192,
-        "swap": 8192
+        "memory": 5120,
+        "swap": 2048
       },
       "community": 24,
       "community_name": "Terraform module: iac",
@@ -265,19 +243,6 @@
       "file_type": "code",
       "norm_label": "102.tf",
       "source_file": "iac/102.tf",
-      "source_location": null,
-      "type": "terraform_file"
-    },
-    {
-      "id": "iac_103",
-      "label": "103.tf",
-      "_origin": "ast",
-      "_terraform_directory": "iac",
-      "community": 24,
-      "community_name": "Terraform module: iac",
-      "file_type": "code",
-      "norm_label": "103.tf",
-      "source_file": "iac/103.tf",
       "source_location": null,
       "type": "terraform_file"
     },
@@ -481,73 +446,43 @@
       "source_location": "L8"
     },
     {
-      "id": "scripts_setup_telegraf_lxcs",
-      "label": "setup-telegraf-lxcs.sh",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "setup-telegraf-lxcs.sh",
-      "file_type": "code",
-      "metadata": {
-        "language": "bash",
-        "kind": "file"
-      },
-      "norm_label": "setup-telegraf-lxcs.sh",
-      "source_file": "scripts/setup-telegraf-lxcs.sh",
-      "source_location": "L1"
-    },
-    {
-      "id": "scripts_setup_telegraf_lxcs_sh__entry",
-      "label": "setup-telegraf-lxcs.sh script",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "setup-telegraf-lxcs.sh",
-      "file_type": "code",
-      "metadata": {
-        "language": "bash",
-        "kind": "bash_entrypoint"
-      },
-      "norm_label": "setup-telegraf-lxcs.sh script",
-      "source_file": "scripts/setup-telegraf-lxcs.sh",
-      "source_location": "L1"
-    },
-    {
-      "id": "docker_100_readme",
-      "label": "100/README.md",
+      "id": "docker_104_readme",
+      "label": "104/README.md",
       "_origin": "ast",
       "community": 2,
       "community_name": "Repository operational architecture",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": "100/readme.md",
-      "source_file": "docker/100/README.md",
+      "norm_label": "104/readme.md",
+      "source_file": "docker/104/README.md",
       "source_location": "L1"
     },
     {
-      "id": "docker_100_readme_compose_project",
-      "label": "Compose project",
+      "id": "docker_104_readme_active_compose_services",
+      "label": "Active Compose services",
       "_origin": "ast",
       "community": 2,
       "community_name": "Repository operational architecture",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "compose project",
-      "source_file": "docker/100/README.md",
-      "source_location": "L26"
+      "norm_label": "active compose services",
+      "source_file": "docker/104/README.md",
+      "source_location": "L27"
     },
     {
-      "id": "docker_100_readme_lxc_100_jellyfin",
-      "label": "LXC 100 \u2014 Jellyfin",
+      "id": "docker_104_readme_lxc_104_service_portal",
+      "label": "LXC 104 \u2014 Service portal",
       "_origin": "ast",
       "community": 2,
       "community_name": "Repository operational architecture",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "lxc 100 \u2014 jellyfin",
-      "source_file": "docker/100/README.md",
+      "norm_label": "lxc 104 \u2014 service portal",
+      "source_file": "docker/104/README.md",
       "source_location": "L1"
     },
     {
-      "id": "docker_100_readme_lxc_definition",
+      "id": "docker_104_readme_lxc_definition",
       "label": "LXC definition",
       "_origin": "ast",
       "community": 2,
@@ -555,11 +490,11 @@
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "lxc definition",
-      "source_file": "docker/100/README.md",
-      "source_location": "L6"
+      "source_file": "docker/104/README.md",
+      "source_location": "L7"
     },
     {
-      "id": "docker_100_readme_operations",
+      "id": "docker_104_readme_operations",
       "label": "Operations",
       "_origin": "ast",
       "community": 2,
@@ -567,68 +502,44 @@
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "operations",
-      "source_file": "docker/100/README.md",
-      "source_location": "L41"
+      "source_file": "docker/104/README.md",
+      "source_location": "L45"
     },
     {
-      "id": "docker_103_readme",
-      "label": "103/README.md",
+      "id": "home_assistant_panel",
+      "label": "HOME_ASSISTANT_PANEL.md",
       "_origin": "ast",
       "community": 2,
       "community_name": "Repository operational architecture",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": "103/readme.md",
-      "source_file": "docker/103/README.md",
+      "norm_label": "home_assistant_panel.md",
+      "source_file": "HOME_ASSISTANT_PANEL.md",
       "source_location": "L1"
     },
     {
-      "id": "docker_103_readme_compose_services",
-      "label": "Compose services",
+      "id": "home_assistant_panel_home_assistant_server_panel",
+      "label": "Home Assistant server panel",
       "_origin": "ast",
       "community": 2,
       "community_name": "Repository operational architecture",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "compose services",
-      "source_file": "docker/103/README.md",
-      "source_location": "L26"
-    },
-    {
-      "id": "docker_103_readme_lxc_103_jellystat_and_jellyseerr",
-      "label": "LXC 103 \u2014 Jellystat and Jellyseerr",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Repository operational architecture",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "lxc 103 \u2014 jellystat and jellyseerr",
-      "source_file": "docker/103/README.md",
+      "norm_label": "home assistant server panel",
+      "source_file": "HOME_ASSISTANT_PANEL.md",
       "source_location": "L1"
     },
     {
-      "id": "docker_103_readme_lxc_definition",
-      "label": "LXC definition",
+      "id": "home_assistant_panel_restore_or_update_the_dashboard",
+      "label": "Restore or update the dashboard",
       "_origin": "ast",
       "community": 2,
       "community_name": "Repository operational architecture",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "lxc definition",
-      "source_file": "docker/103/README.md",
-      "source_location": "L6"
-    },
-    {
-      "id": "docker_103_readme_operations",
-      "label": "Operations",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Repository operational architecture",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "operations",
-      "source_file": "docker/103/README.md",
-      "source_location": "L38"
+      "norm_label": "restore or update the dashboard",
+      "source_file": "HOME_ASSISTANT_PANEL.md",
+      "source_location": "L28"
     },
     {
       "id": "nas_readme",
@@ -691,18 +602,6 @@
       "source_location": "L31"
     },
     {
-      "id": "docker_105_readme_iac_issue_to_resolve",
-      "label": "IaC issue to resolve",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "LXC 105 \u2014 Immich",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "iac issue to resolve",
-      "source_file": "docker/105/README.md",
-      "source_location": "L26"
-    },
-    {
       "id": "docker_105_readme_lxc_105_immich",
       "label": "LXC 105 \u2014 Immich",
       "_origin": "ast",
@@ -739,100 +638,16 @@
       "source_location": "L53"
     },
     {
-      "id": "docker_104_readme",
-      "label": "104/README.md",
+      "id": "docker_105_readme_terraform_state",
+      "label": "Terraform state",
       "_origin": "ast",
-      "community": 21,
-      "community_name": "LXC 104 \u2014 Monitoring and service portal",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "104/readme.md",
-      "source_file": "docker/104/README.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "docker_104_readme_active_compose_services",
-      "label": "Active Compose services",
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "LXC 104 \u2014 Monitoring and service portal",
+      "community": 20,
+      "community_name": "LXC 105 \u2014 Immich",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "active compose services",
-      "source_file": "docker/104/README.md",
-      "source_location": "L27"
-    },
-    {
-      "id": "docker_104_readme_lxc_104_monitoring_and_service_portal",
-      "label": "LXC 104 \u2014 Monitoring and service portal",
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "LXC 104 \u2014 Monitoring and service portal",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "lxc 104 \u2014 monitoring and service portal",
-      "source_file": "docker/104/README.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "docker_104_readme_lxc_definition",
-      "label": "LXC definition",
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "LXC 104 \u2014 Monitoring and service portal",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "lxc definition",
-      "source_file": "docker/104/README.md",
-      "source_location": "L7"
-    },
-    {
-      "id": "docker_104_readme_operations",
-      "label": "Operations",
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "LXC 104 \u2014 Monitoring and service portal",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "operations",
-      "source_file": "docker/104/README.md",
-      "source_location": "L47"
-    },
-    {
-      "id": "home_assistant_panel",
-      "label": "HOME_ASSISTANT_PANEL.md",
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "LXC 104 \u2014 Monitoring and service portal",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "home_assistant_panel.md",
-      "source_file": "HOME_ASSISTANT_PANEL.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "home_assistant_panel_home_assistant_server_panel",
-      "label": "Home Assistant server panel",
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "LXC 104 \u2014 Monitoring and service portal",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "home assistant server panel",
-      "source_file": "HOME_ASSISTANT_PANEL.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "home_assistant_panel_restore_or_update_the_dashboard",
-      "label": "Restore or update the dashboard",
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "LXC 104 \u2014 Monitoring and service portal",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "restore or update the dashboard",
-      "source_file": "HOME_ASSISTANT_PANEL.md",
-      "source_location": "L28"
+      "norm_label": "terraform state",
+      "source_file": "docker/105/README.md",
+      "source_location": "L26"
     },
     {
       "id": "backups",
@@ -892,7 +707,7 @@
       "node_kind": "heading",
       "norm_label": "rollback one service",
       "source_file": "SSD_APPDATA.md",
-      "source_location": "L24"
+      "source_location": "L23"
     },
     {
       "id": "ssd_appdata_ssd_app_data_migration",
@@ -1282,6 +1097,66 @@
       "source_location": "L7"
     },
     {
+      "id": "docker_100_readme",
+      "label": "100/README.md",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "LXC 100 \u2014 Jellyfin",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "100/readme.md",
+      "source_file": "docker/100/README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docker_100_readme_compose_project",
+      "label": "Compose project",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "LXC 100 \u2014 Jellyfin",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "compose project",
+      "source_file": "docker/100/README.md",
+      "source_location": "L26"
+    },
+    {
+      "id": "docker_100_readme_lxc_100_jellyfin",
+      "label": "LXC 100 \u2014 Jellyfin",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "LXC 100 \u2014 Jellyfin",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "lxc 100 \u2014 jellyfin",
+      "source_file": "docker/100/README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docker_100_readme_lxc_definition",
+      "label": "LXC definition",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "LXC 100 \u2014 Jellyfin",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "lxc definition",
+      "source_file": "docker/100/README.md",
+      "source_location": "L6"
+    },
+    {
+      "id": "docker_100_readme_operations",
+      "label": "Operations",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "LXC 100 \u2014 Jellyfin",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "operations",
+      "source_file": "docker/100/README.md",
+      "source_location": "L41"
+    },
+    {
       "id": "scripts_fix_perms",
       "label": "fix-perms.sh",
       "_origin": "ast",
@@ -1488,21 +1363,6 @@
       "file_type": "code",
       "norm_label": "prowlarr",
       "source_file": "docker/102/prowlarr/docker-compose.prowlarr.yml",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "docker_103_jellyseerr_docker_compose_jellyseerr_jellyseerr",
-      "label": "jellyseerr",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 14,
-      "community_name": "jellyseerr",
-      "contributor": null,
-      "file_type": "code",
-      "norm_label": "jellyseerr",
-      "source_file": "docker/103/jellyseerr/docker-compose.jellyseerr.yml",
       "source_location": null,
       "source_url": null
     },
@@ -2090,36 +1950,6 @@
       "source_file": "docker/105/immich/docker-compose.immich.yml",
       "source_location": null,
       "source_url": null
-    },
-    {
-      "id": "docker_103_jellystat_docker_compose_jellystat_jellystat",
-      "label": "jellystat",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 8,
-      "community_name": "jellystat",
-      "contributor": null,
-      "file_type": "code",
-      "norm_label": "jellystat",
-      "source_file": "docker/103/jellystat/docker-compose.jellystat.yml",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "docker_103_jellystat_docker_compose_jellystat_jellystat_db",
-      "label": "jellystat-db",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 8,
-      "community_name": "jellystat",
-      "contributor": null,
-      "file_type": "code",
-      "norm_label": "jellystat-db",
-      "source_file": "docker/103/jellystat/docker-compose.jellystat.yml",
-      "source_location": null,
-      "source_url": null
     }
   ],
   "links": [
@@ -2384,52 +2214,8 @@
       "weight": 1.0
     },
     {
-      "source": "docker_103_readme",
-      "target": "docker_103_readme_lxc_103_jellystat_and_jellyseerr",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docker/103/README.md",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "docker_103_readme_lxc_103_jellystat_and_jellyseerr",
-      "target": "docker_103_readme_compose_services",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docker/103/README.md",
-      "source_location": "L26",
-      "weight": 1.0
-    },
-    {
-      "source": "docker_103_readme_lxc_103_jellystat_and_jellyseerr",
-      "target": "docker_103_readme_operations",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docker/103/README.md",
-      "source_location": "L38",
-      "weight": 1.0
-    },
-    {
-      "source": "docker_103_readme_lxc_103_jellystat_and_jellyseerr",
-      "target": "docker_103_readme_lxc_definition",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docker/103/README.md",
-      "source_location": "L6",
-      "weight": 1.0
-    },
-    {
       "source": "docker_104_readme",
-      "target": "docker_104_readme_lxc_104_monitoring_and_service_portal",
+      "target": "docker_104_readme_lxc_104_service_portal",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2439,7 +2225,7 @@
       "weight": 1.0
     },
     {
-      "source": "docker_104_readme_lxc_104_monitoring_and_service_portal",
+      "source": "docker_104_readme_lxc_104_service_portal",
       "target": "docker_104_readme_active_compose_services",
       "relation": "contains",
       "_origin": "ast",
@@ -2450,18 +2236,18 @@
       "weight": 1.0
     },
     {
-      "source": "docker_104_readme_lxc_104_monitoring_and_service_portal",
+      "source": "docker_104_readme_lxc_104_service_portal",
       "target": "docker_104_readme_operations",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docker/104/README.md",
-      "source_location": "L47",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
-      "source": "docker_104_readme_lxc_104_monitoring_and_service_portal",
+      "source": "docker_104_readme_lxc_104_service_portal",
       "target": "docker_104_readme_lxc_definition",
       "relation": "contains",
       "_origin": "ast",
@@ -2517,7 +2303,7 @@
     },
     {
       "source": "docker_105_readme_lxc_definition",
-      "target": "docker_105_readme_iac_issue_to_resolve",
+      "target": "docker_105_readme_terraform_state",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2589,17 +2375,6 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "iac/102.tf",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "iac_103",
-      "target": "terraform_iac_e914d68f72dbeaa2_proxmox_lxc_guest_jellystats",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "iac/103.tf",
       "source_location": "L1",
       "weight": 1.0
     },
@@ -2747,17 +2522,6 @@
       "weight": 1.0
     },
     {
-      "source": "scripts_setup_telegraf_lxcs",
-      "target": "scripts_setup_telegraf_lxcs_sh__entry",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/setup-telegraf-lxcs.sh",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
       "source": "scripts_update_images",
       "target": "scripts_update_images_sh__entry",
       "relation": "contains",
@@ -2787,7 +2551,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "SSD_APPDATA.md",
-      "source_location": "L24",
+      "source_location": "L23",
       "weight": 1.0
     },
     {
@@ -2820,17 +2584,6 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "iac/102.tf",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "terraform_iac_e914d68f72dbeaa2_directory",
-      "target": "iac_103",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "iac/103.tf",
       "source_location": null,
       "weight": 1.0
     },
@@ -3062,7 +2815,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docker/104/README.md",
-      "source_location": "L45",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -3107,17 +2860,6 @@
       "confidence_score": 1.0,
       "source_file": "README.md",
       "source_location": "L24",
-      "weight": 1.0
-    },
-    {
-      "source": "readme_repository_architecture",
-      "target": "docker_103_readme",
-      "relation": "references",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "README.md",
-      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -3172,7 +2914,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "SSD_APPDATA.md",
-      "source_location": "L21",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -3227,17 +2969,6 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "iac/100.tf",
-      "source_location": "L5",
-      "weight": 1.0
-    },
-    {
-      "source": "terraform_iac_e914d68f72dbeaa2_proxmox_lxc_guest_jellystats",
-      "target": "terraform_iac_e914d68f72dbeaa2_var_lxc_password",
-      "relation": "references",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "iac/103.tf",
       "source_location": "L5",
       "weight": 1.0
     },
@@ -3392,17 +3123,6 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docker/102/sonarr/docker-compose.sonarr.yml",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "docker_103_jellystat_docker_compose_jellystat_jellystat",
-      "target": "docker_103_jellystat_docker_compose_jellystat_jellystat_db",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docker/103/jellystat/docker-compose.jellystat.yml",
       "source_location": null,
       "weight": 1.0
     },

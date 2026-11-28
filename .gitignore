@@ -50,3 +50,6 @@ docker/102/**/*.jpg
 docker/102/**/*.sqlite3*
 docker/102/shelfarr/data/.encryption_keys
 docker/102/shelfarr/data/.secret_key_base
+
+# Local Obsidian client credentials
+.env.client

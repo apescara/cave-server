@@ -8,6 +8,8 @@ services:
     volumes:
       # App data — holds the database and auto-generated secret key (required)
       - /var/lib/cave-appdata/shelfarr/data:/rails/storage
+      # Large audiobook uploads must not fill the LXC's 32 GiB root disk.
+      - /mnt/lake1t/shelfarr/tmp-uploads:/rails/tmp/uploads
       # Your library + download folders — edit the left side
       - /mnt/lake1t/audiobooks:/audiobooks
       - /mnt/lake1t/ebooks:/ebooks
